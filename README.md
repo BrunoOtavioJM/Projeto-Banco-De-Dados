@@ -53,7 +53,6 @@ python src/03_analisar_dados.py
 - Bruno Otávio Jeronimo Melo
 - Italo Ferreira Machado
 - Nathan Alves Queiroz
-- José Victor Alves Oliveira
 - Gustavo Henrique Morais dos Santos
 - Manoel Roberto Ferreira Bezerra
 - Octacílio Vinicius

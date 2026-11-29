@@ -4,7 +4,7 @@
 **Curso:** Tecnológico em Análise e Desenvolvimento de Sistemas (ADS)  
 **Disciplina:** Banco de Dados I — Prof. Esp. Pedro Paz  
 **Avaliação:** Projeto da 2ª Avaliação da Disciplina  
-**Equipe:** Bruno Otávio Jeronimo Melo; Italo Ferreira Machado; Nathan Alves Queiroz; José Victor Alves Oliveira; Gustavo Henrique Morais dos Santos; Manoel Roberto Ferreira Bezerra; Octacílio Vinicius  
+**Equipe:** Bruno Otávio Jeronimo Melo; Italo Ferreira Machado; Nathan Alves Queiroz; Gustavo Henrique Morais dos Santos; Manoel Roberto Ferreira Bezerra; Octacílio Vinicius  
 
 ---
 
@@ -26,7 +26,7 @@ O trabalho foi dividido em seis etapas sequenciais:
 | Etapa | Atividade | Entregáveis | Responsável(is) |
 | :--- | :--- | :--- | :--- |
 | 1. Levantamento | Escolha das APIs (IBGE + CNES) e checagem legal | Fontes validadas | Bruno Otávio Jeronimo Melo, Italo Ferreira Machado |
-| 2. Coleta | Desenvolvimento do script de extração e download dos JSONs | `01_coletar_dados.py`, `dados/originais/` | Nathan Alves Queiroz, José Victor Alves Oliveira |
+| 2. Coleta | Desenvolvimento do script de extração e download dos JSONs | `01_coletar_dados.py`, `dados/originais/` | Nathan Alves Queiroz |
 | 3. Organização | Tratamento, limpeza e geração dos arquivos CSV | `02_organizar_dados.py`, `dados/organizados/` | Gustavo Henrique Morais dos Santos, Manoel Roberto Ferreira Bezerra |
 | 4. Análise e Dicionário | Estatísticas, problemas encontrados e dicionário inicial | `03_analisar_dados.py`, `resumo_analise.json` | Octacílio Vinicius, Bruno Otávio Jeronimo Melo |
 | 5. Documentação e Slides | Redação do Markdown, slides em PDF e envio no GitHub/Classroom | `DOCUMENTACAO.md`, `slides_banco_de_dados.pdf` | Toda a equipe |
@@ -37,21 +37,21 @@ O trabalho foi dividido em seis etapas sequenciais:
 
 ### Reunião 1 — Definição do tema e das fontes de dados
 - **Data:** 27/11/2026
-- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, José Victor, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
+- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
 - **Pauta e decisões:**
   - Definição do recorte geográfico focado na região de Arcoverde (14 municípios da VI GERES e Sertão do Moxotó).
   - Escolha das APIs do IBGE e do DataSUS/CNES por serem bases oficiais, gratuitas e sem restrições de direitos autorais ou dados pessoais.
 
 ### Reunião 2 — Coleta, tratamento e análise dos problemas nos dados
 - **Data:** 28/11/2026 (manhã)
-- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, José Victor, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
+- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
 - **Pauta e decisões:**
   - Execução dos scripts de coleta (740 estabelecimentos no CNES, 39 tipos de unidade e 185 municípios no IBGE).
   - Identificação da diferença entre o código municipal de 6 dígitos (CNES) e 7 dígitos (IBGE), além dos campos nulos e registros desabilitados.
 
 ### Reunião 3 — Modelagem inicial, subtema e revisão do pitch
 - **Data:** 28/11/2026 (noite)
-- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, José Victor, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
+- **Participantes:** Bruno Otávio, Italo Ferreira, Nathan Alves, Gustavo Henrique, Manoel Roberto, Octacílio Vinicius
 - **Pauta e decisões:**
   - Definição das 5 entidades preliminares e escolha do subtema de cobertura da rede SUS por município.
   - Revisão final dos slides em PDF, comentários nos scripts e validação dos itens do checklist antes do push no GitHub.
