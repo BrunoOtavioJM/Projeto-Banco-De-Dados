@@ -29,7 +29,13 @@ Projeto-Banco-De-Dados/
 ├── src/
 │   ├── 01_coletar_dados.py      # Baixa os JSONs originais das APIs do IBGE e CNES
 │   ├── 02_organizar_dados.py    # Limpa e converte os dados para CSVs normalizados
-│   └── 03_analisar_dados.py     # Gera estatísticas e aponta problemas nos dados
+│   ├── 03_analisar_dados.py     # Gera estatísticas e aponta problemas nos dados
+│   └── 04_criar_banco_sqlite.py # Cria o banco SQLite e importa os CSVs organizados
+├── sql/
+│   ├── 01_criar_tabelas.sql     # DDL das 4 tabelas (chaves primárias, estrangeiras e índices)
+│   └── 02_consultas_perguntas.sql # Consultas SQL respondendo às perguntas do projeto
+├── banco/
+│   └── saude_regiao_arcoverde.db # Banco SQLite pronto para abrir no Letos / SQLiteStudio
 ├── dados/
 │   ├── originais/               # Cópia fiel dos arquivos JSON baixados das APIs
 │   └── organizados/             # Tabelas CSV tratadas e resumo da análise
@@ -46,7 +52,10 @@ pip install -r requirements.txt
 python src/01_coletar_dados.py
 python src/02_organizar_dados.py
 python src/03_analisar_dados.py
+python src/04_criar_banco_sqlite.py
 ```
+
+Para explorar as tabelas e rodar as consultas no **Letos (SQLiteStudio)**, basta abrir o arquivo `banco/saude_regiao_arcoverde.db` e executar as queries de `sql/02_consultas_perguntas.sql`.
 
 ## Equipe
 
