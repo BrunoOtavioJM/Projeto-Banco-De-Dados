@@ -1,0 +1,37 @@
+{
+  "data_coleta": "2026-11-28 22:02:49",
+  "municipios_alvo": {
+    "260120": "Arcoverde",
+    "260180": "Betânia",
+    "260280": "Buíque",
+    "260510": "Custódia",
+    "260660": "Ibimirim",
+    "260700": "Inajá",
+    "260805": "Jatobá",
+    "260915": "Manari",
+    "261080": "Pedra",
+    "261100": "Petrolândia",
+    "261410": "Sertânia",
+    "261480": "Tacaratu",
+    "261580": "Tupanatinga",
+    "261600": "Venturosa"
+  },
+  "fontes": {
+    "ibge_municipios": {
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/26/municipios",
+      "registros": 185
+    },
+    "ibge_populacao_2022": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N6[N3[26]]",
+      "registros": 185
+    },
+    "cnes_tipos_unidade": {
+      "url": "https://apidadosabertos.saude.gov.br/cnes/tipounidades",
+      "registros": 39
+    },
+    "cnes_estabelecimentos": {
+      "url": "https://apidadosabertos.saude.gov.br/cnes/estabelecimentos",
+      "registros": 740
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "analise_organizada": {
+    "totais_tabelas": {
+      "municipios_pe": 185,
+      "municipios_regiao_estudo": 14,
+      "tipos_unidade": 39,
+      "turnos_atendimento": 7,
+      "estabelecimentos_saude": 740
+    },
+    "por_municipio": [
+      {
+        "codigo_ibge_6": "260120",
+        "municipio": "Arcoverde",
+        "populacao_2022": 77742,
+        "total_estabelecimentos": 200,
+        "atende_sus_ambulatorial": 72,
+        "atendimento_hospitalar": 6,
+        "estab_por_10mil_hab": 25.73
+      },
+      {
+        "codigo_ibge_6": "261100",
+        "municipio": "Petrolândia",
+        "populacao_2022": 34161,
+        "total_estabelecimentos": 78,
+        "atende_sus_ambulatorial": 29,
+        "atendimento_hospitalar": 2,
+        "estab_por_10mil_hab": 22.83
+      },
+      {
+        "codigo_ibge_6": "260510",
+        "municipio": "Custódia",
+        "populacao_2022": 37699,
+        "total_estabelecimentos": 66,
+        "atende_sus_ambulatorial": 35,
+        "atendimento_hospitalar": 3,
+        "estab_por_10mil_hab": 17.51
+      },
+      {
+        "codigo_ibge_6": "260280",
+        "municipio": "Buíque",
+        "populacao_2022": 52097,
+        "total_estabelecimentos": 63,
+        "atende_sus_ambulatorial": 40,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 12.09
+      },
+      {
+        "codigo_ibge_6": "261410",
+        "municipio": "Sertânia",
+        "populacao_2022": 32811,
+        "total_estabelecimentos": 59,
+        "atende_sus_ambulatorial": 27,
+        "atendimento_hospitalar": 3,
+        "estab_por_10mil_hab": 17.98
+      },
+      {
+        "codigo_ibge_6": "260660",
+        "municipio": "Ibimirim",
+        "populacao_2022": 26593,
+        "total_estabelecimentos": 38,
+        "atende_sus_ambulatorial": 26,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 14.29
+      },
+      {
+        "codigo_ibge_6": "261080",
+        "municipio": "Pedra",
+        "populacao_2022": 22795,
+        "total_estabelecimentos": 35,
+        "atende_sus_ambulatorial": 21,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 15.35
+      },
+      {
+        "codigo_ibge_6": "261580",
+        "municipio": "Tupanatinga",
+        "populacao_2022": 26937,
+        "total_estabelecimentos": 34,
+        "atende_sus_ambulatorial": 23,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 12.62
+      },
+      {
+        "codigo_ibge_6": "261600",
+        "municipio": "Venturosa",
+        "populacao_2022": 17251,
+        "total_estabelecimentos": 32,
+        "atende_sus_ambulatorial": 24,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 18.55
+      },
+      {
+        "codigo_ibge_6": "260805",
+        "municipio": "Jatobá",
+        "populacao_2022": 14020,
+        "total_estabelecimentos": 29,
+        "atende_sus_ambulatorial": 17,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 20.68
+      },
+      {
+        "codigo_ibge_6": "260915",
+        "municipio": "Manari",
+        "populacao_2022": 23763,
+        "total_estabelecimentos": 28,
+        "atende_sus_ambulatorial": 17,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 11.78
+      },
+      {
+        "codigo_ibge_6": "260180",
+        "municipio": "Betânia",
+        "populacao_2022": 11232,
+        "total_estabelecimentos": 27,
+        "atende_sus_ambulatorial": 10,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 24.04
+      },
+      {
+        "codigo_ibge_6": "261480",
+        "municipio": "Tacaratu",
+        "populacao_2022": 23902,
+        "total_estabelecimentos": 27,
+        "atende_sus_ambulatorial": 17,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 11.3
+      },
+      {
+        "codigo_ibge_6": "260700",
+        "municipio": "Inajá",
+        "populacao_2022": 25603,
+        "total_estabelecimentos": 24,
+        "atende_sus_ambulatorial": 16,
+        "atendimento_hospitalar": 1,
+        "estab_por_10mil_hab": 9.37
+      }
+    ],
+    "top_10_tipos_unidade": [
+      {
+        "tipo": "CENTRO DE SAUDE/UNIDADE BASICA",
+        "quantidade": 208
+      },
+      {
+        "tipo": "CLINICA/CENTRO DE ESPECIALIDADE",
+        "quantidade": 140
+      },
+      {
+        "tipo": "CONSULTORIO ISOLADO",
+        "quantidade": 79
+      },
+      {
+        "tipo": "UNIDADE DE APOIO DIAGNOSE E TERAPIA (SADT ISOLADO)",
+        "quantidade": 62
+      },
+      {
+        "tipo": "FARMACIA",
+        "quantidade": 34
+      },
+      {
+        "tipo": "CENTRAL DE ABASTECIMENTO",
+        "quantidade": 26
+      },
+      {
+        "tipo": "POSTO DE SAUDE",
+        "quantidade": 25
+      },
+      {
+        "tipo": "POLO ACADEMIA DA SAUDE",
+        "quantidade": 25
+      },
+      {
+        "tipo": "HOSPITAL GERAL",
+        "quantidade": 20
+      },
+      {
+        "tipo": "UNIDADE DE VIGILANCIA EM SAUDE",
+        "quantidade": 18
+      }
+    ],
+    "por_esfera_administrativa": {
+      "MUNICIPAL": 717,
+      "ESTADUAL": 17,
+      "DUPLA": 6
+    },
+    "atende_ambulatorial_sus": {
+      "sim": 374,
+      "nao": 366
+    }
+  },
+  "problemas_encontrados": {
+    "total_registros_brutos": 740,
+    "desabilitados_no_cadastro": 85,
+    "sem_coordenadas": 38,
+    "campos_com_nulos_ou_vazios": {
+      "natureza_organizacao_entidade": 740,
+      "descricao_nivel_hierarquia": 740,
+      "codigo_natureza_organizacao_unidade": 740,
+      "codigo_nivel_hierarquia_unidade": 740,
+      "codigo_motivo_desabilitacao_estabelecimento": 655,
+      "endereco_email_estabelecimento": 511,
+      "numero_cnpj": 485,
+      "numero_telefone_estabelecimento": 354,
+      "numero_cnpj_entidade": 279,
+      "estabelecimento_possui_centro_cirurgico": 85,
+      "estabelecimento_possui_centro_obstetrico": 85,
+      "estabelecimento_possui_centro_neonatal": 85,
+      "estabelecimento_possui_atendimento_hospitalar": 85,
+      "latitude_estabelecimento_decimo_grau": 38,
+      "longitude_estabelecimento_decimo_grau": 38,
+      "codigo_identificador_turno_atendimento": 1,
+      "descricao_turno_atendimento": 1
+    },
+    "registros_com_espaco_extra_codigo_esfera": 740,
+    "valores_campo_ambulatorial_sus": [
+      "NAO",
+      "SIM"
+    ],
+    "enderecos_sem_numero_ou_sn": 330,
+    "cnpjs_mantenedores_distintos": 25,
+    "coordenadas_fora_faixa_pe": 0
+  }
+}
